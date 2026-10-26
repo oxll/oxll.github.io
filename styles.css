@@ -1,0 +1,17 @@
+a:link,
+a:visited {
+  background-color: white;
+  color: coral;
+  border: 3px solid coral;
+  padding: 10px 20px;
+  font-size: 30px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+}
+
+a:hover,
+a:active {
+  background-color: coral;
+  color: white;
+}
